@@ -1,0 +1,30 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+.accordian {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+}
+.datas {
+  width: 500px;
+}
+.Items {
+  background-color: rgba(250, 190, 51, 0.831);
+  margin-bottom: 10px;
+  padding: 10px 20px;
+}
+.title {
+  color: #703a3a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.content {
+  color: rgb(162, 92, 164);
+  height: auto;
+}

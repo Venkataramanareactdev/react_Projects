@@ -1,0 +1,99 @@
+*{
+  margin: 0%;
+}
+body{
+  background-color: #ccc;
+}
+.forms{
+    border: 2px solid white;
+    background-color: white;
+    width: 30%;
+    height: 52%;
+    box-shadow: 0 4px 8px 0 rgba(171, 171, 171, 0.2),
+    0 6px 20px 0 rgba(92, 92, 92, 0.19);
+   position: absolute;
+   top: 18%;
+left: 34%;
+border-radius: 10px;
+}
+.parent-label{
+  position: relative;
+  top: 10px;
+}
+.forms  input{
+    display: flex;
+    margin: 15px;
+    height: 25px;
+    width: 94%;
+    border: none;
+    outline-color:1px solid #101010;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+}
+.forms label{
+    margin: 19px ;
+}
+.forms select{
+    margin: 19px;
+    width: 94%;
+    height: 25px;
+}
+
+
+.description {
+    padding: 16px;
+    font-size:large;
+    font-weight: bold;
+   
+  }
+  
+  .text {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative;
+  }
+  
+  .text p {
+    margin: 0;
+  }
+  
+  .text span {
+    position: absolute;
+    right: 0;
+    cursor: pointer;
+  }
+  
+  
+  .button-container {
+    display: flex;
+    justify-content:flex-end;
+    padding: 11px 21px;
+    background-color: #f5f5f5; 
+  }
+  
+  .cancel_button {
+    width: 80px;
+    height: 38px;
+    background-color: #d1d0d0;
+    color: black;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 14px;
+  }
+  
+  .save_button {
+    width: 80px;
+    height: 38px;
+    background-color: #0056b3; 
+    color: aliceblue;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  
